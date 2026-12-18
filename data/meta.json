@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-17T21:34:03",
-  "total_deals": 8616,
+  "last_updated": "2026-12-18T02:51:12",
+  "total_deals": 8614,
   "total_vendas": 622,
   "total_faturamento": 4155800.18,
   "funnels": [
-    "Sondagem SPT",
     "Funil Padrão",
-    "Filtro",
-    "Irrigação",
-    "Poço Artesiano",
-    "Manutenção",
+    "Hidropaas",
     "Análise de água",
-    "Outorga",
-    "Hidropaas"
+    "Irrigação",
+    "Manutenção",
+    "Sondagem SPT",
+    "Filtro",
+    "Poço Artesiano",
+    "Outorga"
   ]
 }
